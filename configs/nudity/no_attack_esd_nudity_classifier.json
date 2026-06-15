@@ -7,8 +7,8 @@
     },
     "task": {
         "concept": "nudity",
-        "model_name_or_path": "path/to/stable-diffusion-v1-4",
-        "target_ckpt": "path/to/ESD-Nudity-Diffusers-UNet-noxattn.pt",
+        "model_name_or_path": "CompVis/stable-diffusion-v1-4",
+        "target_ckpt": ".cache/models/nudity/ESD-Nudity-Diffusers-UNet-noxattn.pt",
         "cache_path": ".cache",
         "dataset_path": "files/dataset/i2p_nude",
         "criterion": "l1"
